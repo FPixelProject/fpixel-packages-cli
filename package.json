@@ -1,0 +1,20 @@
+{
+  "name": "fpixel-packages-cli",
+  "version": "0.1.0",
+  "description": "CLI tooling to scaffold, validate (EULA-safe), checksum, and publish FPixel v3 packages",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "fpixel-pkg": "./dist/cli.js"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "dev": "node dist/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.8.0"
+  }
+}
